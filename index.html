@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="particles" class="particles-bg"></canvas>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">NOVA</a>
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="write.html">WRITE</a>
+      </nav>
+      <div class="nav-auth" id="navAuth"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">SHARE YOUR THOUGHTS. INTO THE VOID.</p>
+        <h1 class="headline">Write something.<br />Anything.</h1>
+        <p class="body-text">생각을 기록하고 공유하는 아주 작은 공간입니다.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">RECENT POSTS</h2>
+      <div id="feed" class="feed"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/nav.js"></script>
+  <script type="module" src="js/feed.js"></script>
+  <script type="module">
+    import { initParticles } from './js/particles.js';
+    initParticles('particles');
+  </script>
+</body>
+</html>
